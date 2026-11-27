@@ -21,7 +21,7 @@
 
 ```python
 class Vigneshwaran:
-    name        = "Vigneshwaran M"
+    name        = "SAI VIGNESH"
     location    = "Trichy, Tamil Nadu, India 🇮🇳"
     degree      = "B.Tech – AI & Data Science (2022–2026), CGPA: 8.5"
     email       = "saivigneshas@gmail.com"
